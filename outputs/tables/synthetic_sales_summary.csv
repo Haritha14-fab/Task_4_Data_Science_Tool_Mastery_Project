@@ -1,0 +1,15 @@
+measure,value
+input_rows,602.0
+repeated_order_id_rows,2.0
+clean_rows,600.0
+regions_filled_as_unknown,8.0
+revenue_mismatches,0.0
+revenue_total_units,138955.0
+revenue_mean_units,231.59166666666667
+revenue_median_units,90.0
+revenue_sample_sd_units,295.0270776694107
+revenue_q1_units,48.0
+revenue_q3_units,255.0
+revenue_iqr_units,207.0
+tukey_upper_fence_units,565.5
+values_above_upper_fence,89.0
